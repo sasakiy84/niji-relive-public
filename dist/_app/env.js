@@ -1,1 +1,1 @@
-export const env={}
+export const env={PUBLIC_GTM_CONTAINER_ID:"GTM-PL9R5GSP"}
